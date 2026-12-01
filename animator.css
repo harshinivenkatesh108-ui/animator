@@ -238,6 +238,15 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   letter-spacing: 0.06em;
 }
 
+/* Downloads the finished drawing. Sits to the left of ANIMATE. */
+.download-png {
+  position: absolute;
+  top: 12px;
+  right: 156px;
+  z-index: 10;
+  letter-spacing: 0.06em;
+}
+
 /* Shape and speed controls, overlaid along the bottom of the canvas. */
 .slider-bar {
   position: absolute;
